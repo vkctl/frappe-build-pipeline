@@ -30,11 +30,11 @@
       "_comment": "Use whatever the newest tag is, regardless of prefix"
     },
     {
-      "name": "frappe-whatsapp",
-      "url": "https://github.com/shridarpatil/frappe_whatsapp",
-      "repo": "shridarpatil/frappe_whatsapp",
-      "track": "branch",
-      "branch": "master"
+      "name": "whatsapp",
+      "url": "https://github.com/frappe/whatsapp",
+      "repo": "frappe/whatsapp",
+      "track": "latest_tag",
+      "_comment": "Use whatever the newest tag is, regardless of prefix"
     },
     {
       "name": "offsite-backups",
