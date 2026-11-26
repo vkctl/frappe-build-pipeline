@@ -42,6 +42,13 @@
       "repo": "frappe/offsite_backups",
       "track": "branch",
       "branch": "version-16"
+    },
+    {
+      "name": "crm"
+      "url": "https://github.com/frappe/crm",
+      "repo": "frappe/crm",
+      "track": "tag",
+      "tag_prefix": "v16"
     }
   ]
 }
