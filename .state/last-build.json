@@ -2,35 +2,40 @@
   "apps": {
     "erpnext": {
       "repo": "frappe/erpnext",
-      "ref": "v16.55.0",
-      "sha": "8e10a348daaa93853de8c36dc55ec789a440c219"
+      "ref": "v16.61.0",
+      "sha": "d770a3a62e21113b61c0c9fb932ad5ee236b74ef"
     },
     "hrms": {
       "repo": "frappe/hrms",
-      "ref": "v16.53.2",
-      "sha": "ba5371c5057ae90c3eb6041f28866fe3d749a4f0"
+      "ref": "v16.60.1",
+      "sha": "c1a2f8a0b0ef946ff11fd5c4c33bb81129574999"
     },
     "india-compliance": {
       "repo": "resilient-tech/india-compliance",
-      "ref": "v16.11.0",
-      "sha": "53a39caeedadb91c0a57deb203deb59f845391ed"
+      "ref": "v16.11.2",
+      "sha": "5cf1929a0c32fb8e3163f451d59ad0e569bed0b2"
     },
     "insights": {
       "repo": "frappe/insights",
-      "ref": "v3.15.1",
-      "sha": "c7dc954d8275756deb5ad24f7c35c3f3c2ca1a6c"
+      "ref": "v3.51.0",
+      "sha": "4684507f5dcba741c6fee74b1477b9c41b0bd0c5"
     },
     "whatsapp": {
       "repo": "frappe/whatsapp",
-      "ref": "v1.2.0",
-      "sha": "fa0ec60321f6577bf5e0ad8bafb6cbfa7133d35f"
+      "ref": "v1.4.0",
+      "sha": "19bb858f6bc0f755905345045c62a13e67dacb83"
     },
     "offsite-backups": {
       "repo": "frappe/offsite_backups",
       "ref": "version-16",
       "sha": "4764d4312fe15204fbff0726a44e02c9947ab26c"
+    },
+    "crm": {
+      "repo": "frappe/crm",
+      "ref": "v16.5.0",
+      "sha": "5c94d58af7a769bcb05fcb5ca72899ecd76592f9"
     }
   },
-  "build_tag": "16-build-20261115-53",
-  "built_at": "2026-11-15T16:04:05Z"
+  "build_tag": "16-build-20261128-56",
+  "built_at": "2026-11-28T04:49:00Z"
 }
