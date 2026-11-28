@@ -44,7 +44,7 @@
       "branch": "version-16"
     },
     {
-      "name": "crm"
+      "name": "crm",
       "url": "https://github.com/frappe/crm",
       "repo": "frappe/crm",
       "track": "tag",
